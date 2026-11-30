@@ -21,7 +21,7 @@ about:
       href: cv.pdf
 ---
 
-## About
+## About Me
 
 I am a doctoral student in the Department of Supply Chain Management at Auburn University.
 My research focuses on healthcare supply chains and the impact of policy on supply chain networks.
