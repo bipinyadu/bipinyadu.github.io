@@ -1,0 +1,94 @@
+/* =========================================================
+   Auburn University brand colors
+   Auburn Blue   #0B2341  (Pantone 289 C)
+   Auburn Orange #E86100  (Pantone 158 C)
+   Orange is used for accents only (lines, hover, borders):
+   orange text on white is hard to read, so text stays blue.
+   ========================================================= */
+:root {
+  --au-blue: #0B2341;
+  --au-blue-light: #496E9C;   /* lighter blue from Auburn's theme palette */
+  --au-orange: #E86100;
+  --au-orange-tint: #FDF1E8;  /* very light orange for backgrounds */
+  --text: #222;
+  --muted: #5f6b7a;
+}
+
+body { color: var(--text); }
+
+/* ---------- Links ---------- */
+a { color: var(--au-blue); text-decoration-color: var(--au-orange); }
+a:hover { color: var(--au-orange); }
+
+/* ---------- Header: photo, name, title, then contact buttons ---------- */
+.quarto-about-jolla { display: flex; flex-direction: column; align-items: center; }
+.quarto-about-jolla .about-image {
+  order: 1;
+  border: 4px solid var(--au-orange);
+}
+.quarto-about-jolla .quarto-title-block { order: 2; }
+.quarto-about-jolla .quarto-title .title { color: var(--au-blue); }
+.quarto-about-jolla .subtitle { color: var(--muted); }
+.quarto-about-jolla .about-links { order: 3; margin-top: 0.5rem; }
+.quarto-about-jolla .about-sep { display: none; }
+.quarto-about-jolla .content {
+  order: 4;
+  width: 100%;
+  text-align: left;
+  margin-top: 1.5rem;
+}
+.quarto-about-jolla .content ul { padding-left: 1.2rem; }
+
+/* Contact buttons: blue outline, fill orange on hover */
+.quarto-about-jolla .about-link {
+  color: var(--au-blue) !important;
+  border: 1px solid var(--au-blue) !important;
+  border-radius: 4px;
+  transition: all 0.15s ease;
+}
+.quarto-about-jolla .about-link:hover {
+  color: #fff !important;
+  background-color: var(--au-orange) !important;
+  border-color: var(--au-orange) !important;
+}
+
+/* ---------- Section headings ---------- */
+h2 {
+  color: var(--au-blue);
+  border-bottom: 3px solid var(--au-orange) !important;
+  padding-bottom: 4px;
+  margin-top: 2.2rem;
+}
+h3 { color: var(--au-blue); }
+
+/* ---------- Research entries ---------- */
+.paper {
+  padding: 12px 0;
+  border-bottom: 1px solid #e3e6ea;
+}
+.paper:last-child { border-bottom: none; }
+.note { color: var(--muted); font-size: 0.9em; }
+
+/* "See Abstract" toggles */
+details { margin-top: 6px; }
+summary {
+  cursor: pointer;
+  color: var(--au-blue);
+  font-size: 0.93em;
+  font-weight: 500;
+}
+summary:hover { color: var(--au-orange); }
+details[open] > *:not(summary) {
+  background: var(--au-orange-tint);
+  border-left: 3px solid var(--au-orange);
+  padding: 10px 14px;
+  margin-top: 8px;
+}
+
+/* ---------- Footer: Auburn Blue bar with orange top line ---------- */
+.nav-footer {
+  background-color: var(--au-blue);
+  border-top: 4px solid var(--au-orange);
+  color: #fff;
+}
+.nav-footer, .nav-footer p, .nav-footer a { color: #fff !important; }
